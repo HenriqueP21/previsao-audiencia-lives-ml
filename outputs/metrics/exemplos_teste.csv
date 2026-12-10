@@ -1,0 +1,4 @@
+,live_id,tipo_live,minuto_live,espectadores_atuais,media_movel_5m,delta_1m,evento_critico_tipo,placar_diferenca,concorrencia_nivel,gatilho_5m,contador_tela_flag,diag_evento_prox5,y,pred,pers,erro_abs
+Pico de jogo ao vivo,live_0141,jogo_ao_vivo,111,281809,276095.6,9723,nenhum,1,1,0,1,True,320644.0,283310.2004289881,281809.0,37333.799571011914
+Programa (roda_de_bobo),live_0088,roda_de_bobo,61,56238,56434.4,882,nenhum,0,1,0,0,False,72083.0,57418.41163342594,56238.0,14664.588366574062
+Maior erro absoluto,live_0141,jogo_ao_vivo,119,307790,314357.8,-3566,nenhum,0,1,0,1,False,212514.0,291785.56517464,307790.0,79271.56517463998

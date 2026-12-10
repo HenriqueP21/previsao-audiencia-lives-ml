@@ -1,0 +1,13 @@
+modelo,split,MAE,RMSE,R2,MAPE_%
+Persistência (espectadores_atuais),validacao,3168.807,7084.925,0.969,7.759
+Persistência (espectadores_atuais),teste,3480.153,8154.495,0.977,7.607
+Persistência (media_movel_5m),validacao,4094.765,8666.516,0.954,10.114
+Persistência (media_movel_5m),teste,4504.055,9865.321,0.966,9.904
+Ridge,validacao,2436.358,6145.94,0.977,5.686
+Ridge,teste,2619.317,7045.046,0.983,5.57
+RandomForest,validacao,2273.747,5961.971,0.978,4.968
+RandomForest,teste,2446.662,6641.076,0.985,5.044
+HistGradientBoosting,validacao,2345.027,5913.806,0.979,5.104
+HistGradientBoosting,teste,2591.624,6999.581,0.983,5.204
+HGB (ablação: alvo em nível),validacao,2548.604,6272.452,0.976,5.832
+HGB (ablação: alvo em nível),teste,3005.507,8411.333,0.975,6.457
